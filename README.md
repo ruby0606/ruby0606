@@ -1,2 +1,1 @@
-- 👋 Hi, I’m Ruby. I am trying to learn python and improve my technical skills.
-
+- 👋 Hi, I’m Ruby. I am a Product Manager and an AI enthusiast building tools for earthquake risk and disaster mitigation.
